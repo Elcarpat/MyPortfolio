@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Oi&display=swap');
+
+@theme {
+  --color-background_black: #0D1B2A;
+  --color-background_white: #E8E9EB;
+  --color-secondary: #F58F29;
+  --color-accent: #415A77;
+  --color-text_bio: #FCEFEF;
+
+
+  --font-oi: 'Oi', sans-serif;
+
+}
