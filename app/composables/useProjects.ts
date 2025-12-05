@@ -29,7 +29,7 @@ export const useProjects = () => {
       title: "Cyberslash",
       description: "Jeu vidéo de type rogue-like. Développé en équipe avec le framework de java LibGDX.",
       technologies: ["LibGDX, Gradle"],
-      link: "/project/2",
+      link: "/project/3",
       image: "/CyberslashLogo9923.png",
       durée: "3 semaines",
       date: "novembre 2025",
