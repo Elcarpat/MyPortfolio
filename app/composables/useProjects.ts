@@ -23,6 +23,18 @@ export const useProjects = () => {
       date: "octobre 2025",
       githubLink: "https://github.com/Elcarpat/MyPortfolio",
       liveLink: ""
+    },
+    {
+      id: 3,
+      title: "Cyberslash",
+      description: "Jeu vidéo de type rogue-like. Développé en équipe avec le framework de java LibGDX.",
+      technologies: ["LibGDX, Gradle"],
+      link: "/project/2",
+      image: "/CyberslashLogo9923.png",
+      durée: "3 semaines",
+      date: "novembre 2025",
+      githubLink: "https://github.com/Elcarpat/CyberSlash",
+      livelink: ""
     }
   ];
 
